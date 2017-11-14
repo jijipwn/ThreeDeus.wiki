@@ -31,3 +31,6 @@ A: Just run the .bat file, simple
 
 ### Does it do everything for me?
 A: No... It only Downloads the files, and opens the guide, you need to do it yourself
+
+### What was ThreeDeus originally called?
+A: ThreeDeeEss. This was back when it was only meant for 3DS CFW, thats why there is more options for 3DS atm
