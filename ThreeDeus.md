@@ -1,4 +1,4 @@
-# ThreeDeus - Brick Proof Quick Setup for Nintendo Homebrew
+# ThreeDeus - Brick Proof Quick Downloader for Nintendo Homebrew
 
 ### What is it?
 ThreeDeus does what it says above, It downloads the files needed for Homebrew for your console of choice (Wii U, 3DS, Wii, DSi)
@@ -30,7 +30,5 @@ A: Of Course!
 A: Just run the .bat file, simple
 
 ### Does it do everything for me?
-A: No... It only Downloads the files, and opens the guide, you need to do it yourself
-
-### What was ThreeDeus originally called?
-A: ThreeDeeEss. This was back when it was only meant for 3DS CFW, thats why there is more options for 3DS atm
+A: No... It only Downloads the files, and opens the guide, you need to do it yourself 
+* This is because ThreeDeus is not attempting to replace the guide, it's for assisting you while you're reading the guide.
