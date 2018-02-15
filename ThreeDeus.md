@@ -11,6 +11,8 @@ ThreeDeus does what it says above, It downloads the files needed for Homebrew fo
 
 ### Download:
 You can download ThreeDeus [here.](https://github.com/jijipwn/ThreeDeus/releases/latest)
+You can download the OSX port [here.](https://github.com/GithubPagesStuff/ThreeDeus)
+You can download the GUI version [here.](https://github.com/jijipwn/ThreeDeusGui/releases/latest)
 
 # FAQ:
 
@@ -28,6 +30,8 @@ A: Of Course!
 
 ### How do I use it?
 A: Just run the .bat file, simple
+### Note: you need cURL for it to work now, you can download it [here](https://curl.haxx.se/download.html)
+### Note: you need mega-tools for it to work now, you can download it [here](https://megatools.megous.com/)
 
 ### Does it do everything for me?
 A: No... It only Downloads the files, and opens the guide, you need to do it yourself 
